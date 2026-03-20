@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "dotenv": "^8.2.0",
-    "next": "^9.1.2",
+    "next": "^15.5.14",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
     "typescript": "^4.1.3"
